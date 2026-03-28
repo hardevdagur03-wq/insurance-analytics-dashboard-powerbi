@@ -41,7 +41,7 @@ This project helps identify:
 ## 📊 Power BI Dashboard Overview
 
 <p align="center">
-  <img src="images/dashboard_preview.png" width="850"/>
+  <img src="Dshboard_pic.png" width="850"/>
 </p>
 
 ---
